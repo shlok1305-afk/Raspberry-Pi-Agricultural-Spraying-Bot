@@ -177,4 +177,5 @@ controls, motor speed adjustment and pump switching.*
 The following original project footage showcases the
 assembled agricultural spraying robot and its mobility.
 
-[Watch or Download Robot Demonstration](https://github.com/shlok1305-afk/Raspberry-Pi-Agricultural-Spraying-Bot/raw/refs/heads/main/robot-demonstration.mp4.mp4)
+
+https://github.com/user-attachments/assets/adce3001-a2b8-4b48-9b6a-53c1e4835c29
