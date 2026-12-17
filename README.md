@@ -40,6 +40,73 @@ in July 2025.
 - Hardware-Software Integration
 
 
+## Software and Technologies
+
+| Technology | Application |
+|---|---|
+| Python | Robot control programming |
+| Tkinter | Graphical user interface development |
+| Thonny IDE | Python development and testing |
+| Raspberry Pi OS | System operating environment |
+| GPIO | Motor driver and relay interfacing |
+| CSI Camera | Live visual monitoring |
+| BTS7960 | DC motor control |
+| Dual-Channel Relay | Pump switching and control |
+
+## System Architecture
+
+```mermaid
+flowchart TD
+    A[Tkinter Control Interface] <--> B[Raspberry Pi]
+    C[CSI Camera] --> B
+    B --> D[BTS7960 Motor Drivers]
+    D --> E[Johnson DC Motors]
+    B --> F[Dual-Channel Relay]
+    F --> G[Two Liquid Pumps]
+```
+
+## Working Principle
+
+- The Raspberry Pi acts as the central processing
+  and control unit.
+
+- A Python-based graphical interface developed
+  using Tkinter provides directional movement
+  and spraying controls.
+
+- Motor control commands are processed through
+  the Raspberry Pi GPIO pins and BTS7960 motor
+  drivers.
+
+- The CSI camera provides visual feedback through
+  the application interface.
+
+- A dual-channel relay module controls the two
+  liquid pumps used in the spraying mechanism.
+
+- The software is developed and tested using
+  Thonny IDE.
+
+## My Contributions
+
+As a member of the project team, I contributed to:
+
+- Python-based robot control programming.
+- Tkinter graphical interface development.
+- Raspberry Pi and CSI camera integration.
+- Motor driver and relay interfacing.
+- Hardware assembly and system integration.
+- Functional testing and prototype troubleshooting.
+
+## Future Enhancements
+
+- Wireless control and monitoring.
+- MQTT-based IoT communication.
+- Sensor-based autonomous navigation.
+- Real-time telemetry and data logging.
+- Automatic spraying based on sensor feedback.
+
+- 
 ## Project Gallery
 
 ### Completed Robot Prototype
