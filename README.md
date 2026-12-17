@@ -38,3 +38,33 @@ in July 2025.
 - Camera Interfacing
 - Application-Based Control
 - Hardware-Software Integration
+
+
+## Project Gallery
+
+### Completed Robot Prototype
+
+<img src="./sprayingbot.png" width="450">
+
+*Completed agricultural spraying robot prototype.
+Background digitally edited for presentation.*
+
+### Initial Hardware and Software Testing
+
+<img src="./initial_stage.webp" width="550">
+
+*Initial component interfacing and motor control testing.*
+
+### Control Application and Camera Feed
+
+<img src="./app_interface.webp" width="450">
+
+*Graphical control interface with directional commands
+and camera feed.*
+
+### Hardware Assembly and Integration
+
+<img src="./spraying_prototype.webp" width="450">
+
+*Original prototype showing the mechanical structure,
+electronic components, wiring and spraying assembly.*
