@@ -170,3 +170,11 @@ electronic components, wiring and spraying assembly.*
 *Reconstructed Tkinter control application running
 in desktop simulation mode, demonstrating directional
 controls, motor speed adjustment and pump switching.*
+
+
+## Robot Demonstration
+
+The following original project footage showcases the
+assembled agricultural spraying robot and its mobility.
+
+[Watch the Robot Demonstration](./robot-demonstration.mp4)
