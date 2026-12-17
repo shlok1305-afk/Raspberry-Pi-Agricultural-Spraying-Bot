@@ -165,7 +165,7 @@ electronic components, wiring and spraying assembly.*
 
 ### Python GUI Simulation
 
-<img src="./gui-simulation.png" width="550">
+<img src="./gui-simulation.png.png" width="550">
 
 *Reconstructed Tkinter control application running
 in desktop simulation mode, demonstrating directional
