@@ -106,7 +106,34 @@ As a member of the project team, I contributed to:
 - Real-time telemetry and data logging.
 - Automatic spraying based on sensor feedback.
 
-- 
+
+## Source Code
+
+The Python implementation reconstructs the original project
+functionality based on the hardware architecture and control
+interface developed during the internship.
+
+[View Python Source Code](./robot_control.py)
+
+### Running in Simulation Mode
+
+```bash
+python robot_control.py
+```
+
+### Software Dependencies
+
+- Python 3
+- Tkinter
+- GPIO Zero (hardware mode)
+- Picamera2 (hardware mode)
+- Pillow (camera preview)
+
+**Note:** This is a reconstructed reference implementation.
+GPIO assignments require verification against the physical
+hardware before deployment.
+
+
 ## Project Gallery
 
 ### Completed Robot Prototype
