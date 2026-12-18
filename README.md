@@ -187,4 +187,4 @@ This video showcases the assembled prototype from multiple
 angles, highlighting the mechanical structure, Raspberry Pi,
 motor drivers, wiring and spraying assembly.
 
-[Watch the Hardware Walkthrough](./hardware-walkthrough.mp4)
+[Watch the Hardware Walkthrough](./hardware-walkthrough.mp4.mp4)
