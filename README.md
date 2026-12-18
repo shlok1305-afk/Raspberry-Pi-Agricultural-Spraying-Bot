@@ -113,13 +113,12 @@ The Python implementation reconstructs the original project
 functionality based on the hardware architecture and control
 interface developed during the internship.
 
-[View Python Source Code](./robot_control.py)
+[View Python Source Code](sprayingbot_control_code.py)
 
 ### Running in Simulation Mode
 
 ```bash
-python robot_control.py
-```
+python sprayingbot_control_code.py```
 
 ### Software Dependencies
 
