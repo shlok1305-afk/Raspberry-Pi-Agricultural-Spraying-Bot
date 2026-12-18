@@ -179,3 +179,12 @@ assembled agricultural spraying robot and its mobility.
 
 
 https://github.com/user-attachments/assets/adce3001-a2b8-4b48-9b6a-53c1e4835c29
+
+
+### Detailed Hardware Walkthrough
+
+This video showcases the assembled prototype from multiple
+angles, highlighting the mechanical structure, Raspberry Pi,
+motor drivers, wiring and spraying assembly.
+
+[Watch the Hardware Walkthrough](./hardware-walkthrough.mp4)
