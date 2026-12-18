@@ -118,7 +118,8 @@ interface developed during the internship.
 ### Running in Simulation Mode
 
 ```bash
-python sprayingbot_control_code.py```
+python sprayingbot_control_code.py
+```
 
 ### Software Dependencies
 
